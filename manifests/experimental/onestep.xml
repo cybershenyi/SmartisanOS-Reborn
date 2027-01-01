@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest>
+  <remove-project name="LineageOS/android_frameworks_base" path="frameworks/base" />
+  <project path="frameworks/base" name="OpenSmartisanOS/android_frameworks_base" remote="github" revision="c482886ddb0283ba9e7be9e342eab5c7d8360f40" upstream="refs/heads/lineage-23.2" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <remove-project name="LineageOS/android_packages_apps_Launcher3" path="packages/apps/Launcher3" />
+  <project path="packages/apps/Launcher3" name="OpenSmartisanOS/android_packages_apps_Launcher3" remote="github" revision="9222aa7dc53edcd84e7d7d1f5ff65706f622bf1b" upstream="refs/heads/lineage-23.2" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
+  <remove-project name="LineageOS/android_packages_apps_Settings" path="packages/apps/Settings" />
+  <project path="packages/apps/Settings" name="OpenSmartisanOS/android_packages_apps_Settings" remote="github" revision="b109fa538c3a97c027e1ca0b4479e847edba4556" upstream="refs/heads/lineage-23.2" groups="pdk-fs,sysui-studio" />
+  <remove-project name="LineageOS/android_system_sepolicy" path="system/sepolicy" />
+  <project path="system/sepolicy" name="OpenSmartisanOS/android_system_sepolicy" remote="github" revision="2c81d4cb46f0d5ba9bd9996d619fcce7a02a5550" upstream="refs/heads/lineage-23.2" groups="pdk" />
+  <project path="packages/apps/Sidebar" name="OpenSmartisanOS/android_packages_apps_Sidebar" remote="github" revision="81b0949119c2431e99b744613c9436ac2b7a8185" upstream="refs/heads/lineage-23.2" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+</manifest>

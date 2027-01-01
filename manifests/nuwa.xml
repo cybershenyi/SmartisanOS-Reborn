@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest>
+  <project path="device/xiaomi/nuwa" name="LineageOS/android_device_xiaomi_nuwa" remote="github" revision="5b6d498f9303c952b6e2fd655ee42a1a95d86b9e" upstream="refs/heads/lineage-23.2" />
+  <project path="device/xiaomi/sm8550-common" name="LineageOS/android_device_xiaomi_sm8550-common" remote="github" revision="dfb9e56a0d9c38742ec569471d25657f91a4a38b" upstream="refs/heads/lineage-23.2" />
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="942fd15e260a1fe75121038fe45c2f5bd0646be4" upstream="refs/heads/lineage-23.2" />
+  <project path="kernel/xiaomi/sm8550" name="LineageOS/android_kernel_xiaomi_sm8550" remote="github" revision="093e3da978e7b954d041a261d40975957c7fe6f1" upstream="refs/heads/lineage-23.2" />
+  <project path="kernel/xiaomi/sm8550-devicetrees" name="LineageOS/android_kernel_xiaomi_sm8550-devicetrees" remote="github" revision="acfb24b4006bc2e0f2333181ce98c08c6e322a49" upstream="refs/heads/lineage-23.2" />
+  <project path="kernel/xiaomi/sm8550-modules" name="LineageOS/android_kernel_xiaomi_sm8550-modules" remote="github" revision="9e8972287159837a256d0afcddc3f636f67ce8dd" upstream="refs/heads/lineage-23.2" />
+</manifest>
