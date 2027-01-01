@@ -1,0 +1,27 @@
+# Local checkouts, work products and development environments
+/upstream/
+/work/
+/out/
+/vendor/
+/.repo/
+.DS_Store
+.idea/
+.gradle/
+__pycache__/
+*.py[cod]
+*.log
+local.properties
+.env
+.env.*
+# Device artifacts and signing material
+*.img
+*.bin
+*.apk
+*.apex
+*.zip
+*.keystore
+*.jks
+*.pk8
+*.p12
+*.pem
+*.key
